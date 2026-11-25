@@ -9,12 +9,12 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..500;1,6..72,300..500&family=Geist:wght@300..600&display=swap">
-<link rel="stylesheet" href="style.css?v=7">
+<link rel="stylesheet" href="style.css?v=8">
 </head>
-<body>
+<body data-inquiry="brand">
 <header class="nav"><div class="wrap">
   <a href="index.html" class="wordmark">Norman Talent Group</a>
-  <nav class="nav-links" aria-label="Main"><a href="#offer">What you get</a><a href="#roster">Roster</a><a href="#partners">Past partners</a><a href="#request">Request</a><a href="index.html" class="nav-cta">For creators</a></nav>
+  <nav class="nav-links" aria-label="Main"><a href="#offer">What you get</a><a href="#roster">Roster</a><a href="#partners">Past partners</a><a href="#faq">FAQ</a><a href="#request">Request</a><a href="index.html" class="nav-cta">For creators</a></nav>
 </div></header>
 
 <main>
@@ -22,7 +22,7 @@
   <p class="eyebrow">For brands</p>
   <h1>Vetted outdoor talent. <em>One point of contact.</em></h1>
   <p class="lede">I represent a short roster of hiking and outdoor-adventure creators, and I run every campaign myself, from first pitch to final invoice.</p>
-  <div class="cta-row"><a class="btn" href="mailto:partnerships@normantalentgroup.com?subject=Roster%20request">Request the roster</a><a class="btn ghost" href="#roster">See the creators</a></div>
+  <div class="cta-row"><a class="btn" href="mailto:partnerships@normantalentgroup.com?subject=Roster%20request" data-open-inquiry>Request the roster</a><a class="btn ghost" href="#roster">See the creators</a></div>
   <div class="stats">
     <div><div class="big" data-creator-count>8</div><div class="cap">Creators on the roster</div></div>
     <div><div class="big" data-combined-followers>3.3M+</div><div class="cap">Combined Instagram and TikTok followers</div></div>
@@ -58,10 +58,23 @@
   <ul class="brand-list"><li>Marriott</li><li>DJI</li><li>Subaru</li><li>Oakley</li><li>REI</li><li>Hasselblad</li><li>CLIF Bar</li><li>Anker</li><li>KEEN</li><li>Apple TV</li><li>Insta360</li><li>GMC</li><li>The Wilderness Society</li><li>SharkNinja</li><li>Pioneer Camp</li><li>Tessan</li><li>Opal</li><li>Hattvika Lodge</li></ul>
 </div></section>
 
+<section class="section" id="faq"><div class="wrap">
+  <p class="eyebrow">FAQ</p>
+  <h2>Questions brands ask</h2>
+  <div class="faq">
+    <details><summary>What does a campaign cost?</summary><p>It depends on the creator, the deliverables and usage rights. Paid partnerships start at $2,500. Send an inquiry and I'll come back with exact rates.</p></details>
+    <details><summary>Who will I be working with?</summary><p>Me, from first pitch to final invoice. There's no account team in between.</p></details>
+    <details><summary>What kind of creators do you represent?</summary><p>Hiking, camping, overland, snow and adventure creators, each chosen personally, with real, checkable audiences.</p></details>
+    <details><summary>What do you handle once we agree?</summary><p>Contracts, product shipping, drafts, approvals and usage terms, through to payment.</p></details>
+    <details><summary>How do I get rates and media kits?</summary><p>Send an inquiry with your brand, campaign goals and budget range. I'll follow up with rates, audience data and availability.</p></details>
+  </div>
+</div></section>
+
 <section class="section" id="request"><div class="wrap contact">
   <div><p class="eyebrow">Request</p><h2>Want the full roster and media kits?</h2><p class="lede">Send your brand, campaign goals and budget range, and I'll follow up with rates, audience data and availability.</p></div>
   <div class="links">
-    <a class="btn" href="mailto:partnerships@normantalentgroup.com?subject=Roster%20request">Request the roster</a>
+    <a class="btn" href="mailto:partnerships@normantalentgroup.com?subject=Roster%20request" data-open-inquiry>Send an inquiry</a>
+    <p class="alt">Or email <a href="mailto:partnerships@normantalentgroup.com?subject=Roster%20request">partnerships@normantalentgroup.com</a></p>
     <p class="alt">Looking to get signed instead? <a href="index.html">Visit the creator page</a>.</p>
   </div>
 </div></section>
@@ -69,5 +82,6 @@
 <footer><div class="wrap"><div>&copy; 2026 Norman Talent Group</div><div>Denver, Colorado</div></div></footer>
 <script src="roster.js?v=4"></script>
 <script src="brands-marquee.js?v=3"></script>
+<script src="inquiry.js?v=1"></script>
 </body>
 </html>
