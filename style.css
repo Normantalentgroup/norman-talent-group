@@ -160,3 +160,10 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
 .inquiry-done { color: var(--clay); margin: 0; }
 .inquiry-form .iq-hp { position: absolute; left: -9999px; width: 1px; }
 @media (max-width: 560px) { .inquiry-form { grid-template-columns: 1fr; } }
+.faq ul { margin: 0 0 16px; padding-left: 20px; color: var(--ink2); max-width: 640px; }
+.faq li { margin-bottom: 6px; }
+.faq details p:first-of-type:not(:last-child) { margin-bottom: 10px; }
+.faq summary:focus { outline: none; }
+.faq summary:focus-visible { outline: 1px solid var(--clayline); outline-offset: 2px; }
+.inquiry h2 + .inquiry-intro { margin: -12px 0 22px; }
+.inquiry-intro { font-size: 14px; color: var(--ink2); }

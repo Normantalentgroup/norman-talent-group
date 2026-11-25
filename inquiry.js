@@ -22,16 +22,18 @@
     : '<div><label for="iq-name">Your name</label><input id="iq-name" name="Name" type="text" autocomplete="name" required></div>' +
       '<div><label for="iq-email">Email</label><input id="iq-email" name="Email" type="email" autocomplete="email" required></div>' +
       '<div class="full"><label for="iq-handle">Your handles</label><input id="iq-handle" name="Handles" type="text" placeholder="@you on Instagram, TikTok, YouTube" required></div>' +
+      '<div class="full"><label for="iq-size">Your biggest following</label><select id="iq-size" name="Biggest following" required>' + options(['Under 20K', '20K to 50K', '50K to 100K', '100K to 250K', '250K to 1M', '1M+']) + '</select></div>' +
       '<div class="full"><label for="iq-msg">What are you working toward?</label><textarea id="iq-msg" name="Goals"></textarea></div>' + found;
 
   var title = kind === 'brand' ? 'Tell me about your campaign' : 'Tell me about your channels';
+  var intro = kind === 'brand' ? '' : '<p class="inquiry-intro">I usually take on outdoor creators with 50K+ followers on Instagram or 20K+ subscribers on YouTube.</p>';
   var subjectBase = kind === 'brand' ? 'Campaign inquiry' : 'Representation inquiry';
 
   var dlg = document.createElement('dialog');
   dlg.className = 'inquiry';
   dlg.setAttribute('aria-labelledby', 'iq-title');
   dlg.innerHTML = '<form method="dialog" class="inquiry-close"><button aria-label="Close">&times;</button></form>' +
-    '<p class="eyebrow">Inquiry</p><h2 id="iq-title">' + title + '</h2>' +
+    '<p class="eyebrow">Inquiry</p><h2 id="iq-title">' + title + '</h2>' + intro +
     '<form class="inquiry-form" novalidate>' + fields +
     '<input class="iq-hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">' +
     '<div class="full inquiry-foot"><button class="btn" type="submit">Send inquiry</button><p class="inquiry-note">Goes straight to Norman\'s inbox.</p></div>' +
