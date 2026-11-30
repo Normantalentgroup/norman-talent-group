@@ -102,23 +102,6 @@
       },
       "photo": "images/creators/kristian.jpg",
       "mediaKit": null
-    },
-    {
-      "name": "Landen",
-      "handle": "@stripping.streamers",
-      "niche": "Fishing and outdoor storytelling from Idaho, chasing big fish and big dreams.",
-      "platforms": {
-        "instagram": {
-          "url": "https://www.instagram.com/stripping.streamers/",
-          "followers": 65897
-        },
-        "tiktok": {
-          "url": "https://www.tiktok.com/@stripping.streamers",
-          "followers": 27000
-        }
-      },
-      "photo": "images/creators/landen-rindlisbacher.jpg",
-      "mediaKit": null
     }
   ]
 }
