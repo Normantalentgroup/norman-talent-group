@@ -75,7 +75,7 @@
     });
     update();
   }
-  fetch('creators.json').then(function (r) { return r.json(); }).then(function (d) {
+  fetch('creators.json', { cache: 'no-cache' }).then(function (r) { return r.json(); }).then(function (d) {
     var list = d.creators.slice().sort(function (a, b) { return total(b) - total(a); });
     var grid = document.getElementById('roster-grid');
     if (grid) { grid.innerHTML = list.map(card).join(''); initCarousel(grid); }

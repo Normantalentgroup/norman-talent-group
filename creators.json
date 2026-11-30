@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-16",
+  "updated": "2026-11-30",
   "creators": [
     {
       "name": "Peak Tyler",
@@ -8,11 +8,11 @@
       "platforms": {
         "instagram": {
           "url": "https://www.instagram.com/peaktylerr/",
-          "followers": 462025
+          "followers": 540463
         },
         "tiktok": {
           "url": "https://www.tiktok.com/@peaktyler",
-          "followers": 359200
+          "followers": 385200
         }
       },
       "photo": "images/creators/peak-tyler.jpg",
@@ -25,15 +25,15 @@
       "platforms": {
         "instagram": {
           "url": "https://www.instagram.com/charliestringr/",
-          "followers": 398399
+          "followers": 419555
         },
         "tiktok": {
           "url": "https://www.tiktok.com/@charliestringr",
-          "followers": 239700
+          "followers": 246900
         }
       },
       "photo": "images/creators/charlie-stringer.png",
-      "mediaKit": "https://charlie.normantalentgroup.com"
+      "mediaKit": null
     },
     {
       "name": "Seth Fixsen",
@@ -42,11 +42,11 @@
       "platforms": {
         "instagram": {
           "url": "https://www.instagram.com/boarders.in.the.back/",
-          "followers": 293222
+          "followers": 292498
         },
         "tiktok": {
           "url": "https://www.tiktok.com/@boarders.in.the.back",
-          "followers": 296000
+          "followers": 296100
         }
       },
       "photo": "images/creators/seth-fixsen.jpg",
@@ -59,11 +59,11 @@
       "platforms": {
         "instagram": {
           "url": "https://www.instagram.com/bigbatbilly/",
-          "followers": 227308
+          "followers": 401288
         },
         "tiktok": {
           "url": "https://www.tiktok.com/@bigbatbilly",
-          "followers": 223300
+          "followers": 229300
         }
       },
       "photo": "images/creators/billy-venezia.jpg",
@@ -76,11 +76,11 @@
       "platforms": {
         "instagram": {
           "url": "https://www.instagram.com/kyle__papineau/",
-          "followers": 310043
+          "followers": 308468
         },
         "tiktok": {
           "url": "https://www.tiktok.com/@kylepapineau",
-          "followers": 81100
+          "followers": 80800
         }
       },
       "photo": "images/creators/kyle-papineau.jpg",
@@ -93,11 +93,11 @@
       "platforms": {
         "instagram": {
           "url": "https://www.instagram.com/lifebykristian/",
-          "followers": 110059
+          "followers": 115932
         },
         "tiktok": {
           "url": "https://www.tiktok.com/@lifebykristian",
-          "followers": 63100
+          "followers": 68300
         }
       },
       "photo": "images/creators/kristian.jpg",
@@ -110,11 +110,11 @@
       "platforms": {
         "instagram": {
           "url": "https://www.instagram.com/stripping.streamers/",
-          "followers": 49820
+          "followers": 65897
         },
         "tiktok": {
           "url": "https://www.tiktok.com/@stripping.streamers",
-          "followers": 24800
+          "followers": 27000
         }
       },
       "photo": "images/creators/landen-rindlisbacher.jpg",
