@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-24",
   "creators": [
     {
       "name": "Peak Tyler",
@@ -8,15 +8,19 @@
       "platforms": {
         "instagram": {
           "url": "https://www.instagram.com/peaktylerr/",
-          "followers": 541400
+          "followers": 585400
         },
         "tiktok": {
           "url": "https://www.tiktok.com/@peaktyler",
-          "followers": 385700
+          "followers": 403000
         }
       },
       "photo": "images/creators/peak-tyler.jpg",
-      "mediaKit": null
+      "mediaKit": null,
+      "countSource": {
+        "instagram": "CreatorsJet public kit page, read Dec 24 2026",
+        "tiktok": "CreatorsJet public kit page, read Dec 24 2026"
+      }
     },
     {
       "name": "Charlie Stringer",
@@ -25,15 +29,19 @@
       "platforms": {
         "instagram": {
           "url": "https://www.instagram.com/charliestringr/",
-          "followers": 419800
+          "followers": 424600
         },
         "tiktok": {
           "url": "https://www.tiktok.com/@charliestringr",
-          "followers": 246900
+          "followers": 252200
         }
       },
       "photo": "images/creators/charlie-stringer.png",
-      "mediaKit": null
+      "mediaKit": null,
+      "countSource": {
+        "instagram": "CreatorsJet public kit page, read Dec 24 2026",
+        "tiktok": "TikTok public profile, read Dec 24 2026"
+      }
     },
     {
       "name": "Seth Fixsen",
@@ -42,15 +50,19 @@
       "platforms": {
         "instagram": {
           "url": "https://www.instagram.com/boarders.in.the.back/",
-          "followers": 292498
+          "followers": 301136
         },
         "tiktok": {
           "url": "https://www.tiktok.com/@boarders.in.the.back",
-          "followers": 296100
+          "followers": 295800
         }
       },
       "photo": "images/creators/seth-fixsen.jpg",
-      "mediaKit": null
+      "mediaKit": null,
+      "countSource": {
+        "instagram": "Instagram public profile, read Dec 24 2026",
+        "tiktok": "TikTok public profile, read Dec 24 2026"
+      }
     },
     {
       "name": "Billy Venezia",
@@ -59,15 +71,19 @@
       "platforms": {
         "instagram": {
           "url": "https://www.instagram.com/bigbatbilly/",
-          "followers": 403100
+          "followers": 451200
         },
         "tiktok": {
           "url": "https://www.tiktok.com/@bigbatbilly",
-          "followers": 229400
+          "followers": 237400
         }
       },
-      "photo": "images/creators/billy-venezia.jpg",
-      "mediaKit": null
+      "photo": "images/creators/billy-venezia-1254.jpg",
+      "mediaKit": null,
+      "countSource": {
+        "instagram": "CreatorsJet public kit page, read Dec 24 2026",
+        "tiktok": "CreatorsJet public kit page, read Dec 24 2026"
+      }
     },
     {
       "name": "Kyle Papineau",
@@ -76,15 +92,19 @@
       "platforms": {
         "instagram": {
           "url": "https://www.instagram.com/kyle__papineau/",
-          "followers": 308400
+          "followers": 306500
         },
         "tiktok": {
           "url": "https://www.tiktok.com/@kylepapineau",
-          "followers": 80800
+          "followers": 80600
         }
       },
       "photo": "images/creators/kyle-papineau.jpg",
-      "mediaKit": null
+      "mediaKit": null,
+      "countSource": {
+        "instagram": "CreatorsJet public kit page, read Dec 24 2026",
+        "tiktok": "TikTok public profile, read Dec 24 2026"
+      }
     },
     {
       "name": "Kristian",
@@ -93,15 +113,93 @@
       "platforms": {
         "instagram": {
           "url": "https://www.instagram.com/lifebykristian/",
-          "followers": 116000
+          "followers": 119100
         },
         "tiktok": {
           "url": "https://www.tiktok.com/@lifebykristian",
-          "followers": 68400
+          "followers": 71500
         }
       },
-      "photo": "images/creators/kristian.jpg",
-      "mediaKit": null
+      "photo": "images/creators/kristian-1254.jpg",
+      "mediaKit": null,
+      "countSource": {
+        "instagram": "CreatorsJet public kit page, read Dec 24 2026",
+        "tiktok": "CreatorsJet public kit page, read Dec 24 2026"
+      }
+    },
+    {
+      "name": "Kendall Rose",
+      "handle": "@kendallrosephoto",
+      "niche": "Underwater wildlife photographer and filmmaker in Australia, known for her work with sharks.",
+      "platforms": {
+        "instagram": {
+          "url": "https://www.instagram.com/kendallrosephoto/",
+          "followers": 367900
+        },
+        "tiktok": {
+          "url": "https://www.tiktok.com/@kendallrosephoto",
+          "followers": 52500
+        }
+      },
+      "photo": "images/creators/kendall-rose.jpg",
+      "mediaKit": null,
+      "countSource": {
+        "instagram": "CreatorsJet public kit page, read Dec 24 2026",
+        "tiktok": "CreatorsJet public kit page, read Dec 24 2026"
+      }
+    },
+    {
+      "name": "Andrew Iwanicki",
+      "handle": "@andrewiwanicki",
+      "niche": "Colorado adventure filmmaker and photographer: backpacking, remote landscapes and travel stories.",
+      "platforms": {
+        "instagram": {
+          "url": "https://www.instagram.com/andrewiwanicki/",
+          "followers": 95800
+        },
+        "tiktok": {
+          "url": "https://www.tiktok.com/@andrewiwanicki",
+          "followers": 406800
+        }
+      },
+      "photo": "images/creators/andrew-iwanicki.jpg",
+      "mediaKit": null,
+      "countSource": {
+        "instagram": "CreatorsJet public kit page, read Dec 24 2026",
+        "tiktok": "CreatorsJet public kit page, read Dec 24 2026"
+      }
+    },
+    {
+      "name": "Renaud Blondin",
+      "handle": "@renaud_blondin",
+      "niche": "Skier and mountain filmmaker from Montreal: backcountry skiing, winter camping and expedition films.",
+      "platforms": {
+        "instagram": {
+          "url": "https://www.instagram.com/renaud_blondin/",
+          "followers": 154975
+        }
+      },
+      "photo": "images/creators/renaud-blondin.jpg",
+      "mediaKit": null,
+      "countSource": {
+        "instagram": "Instagram public profile, read Dec 24 2026"
+      }
+    },
+    {
+      "name": "Jacques Hammond",
+      "handle": "@jacqhaaam",
+      "niche": "Outdoor and travel creator based in Iceland, filming the island's wild places.",
+      "platforms": {
+        "instagram": {
+          "url": "https://www.instagram.com/jacqhaaam/",
+          "followers": 34900
+        }
+      },
+      "photo": "images/creators/jacques-hammond.jpg",
+      "mediaKit": null,
+      "countSource": {
+        "instagram": "CreatorsJet public kit page, read Dec 24 2026"
+      }
     }
   ]
 }
