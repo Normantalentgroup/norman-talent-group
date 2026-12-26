@@ -1,0 +1,40 @@
+# Refreshes follower counts in creators.json once a day from the public
+# CreatorsJet roster page. Free: no key and no secret.
+# Scheduled runs only happen from the default branch (main), where the new
+# numbers are saved and the site updates itself.
+# On any other branch, a push that touches this job runs it as a dry run: it
+# reads the pages and reports, and writes nothing.
+name: Refresh follower counts
+on:
+  schedule:
+    - cron: "15 13 * * *"   # about 6:15 AM Denver time, every day
+  workflow_dispatch:
+  push:
+    branches-ignore: [main]
+    paths:
+      - "scripts/refresh_counts.py"
+      - ".github/workflows/refresh-counts.yml"
+permissions:
+  contents: write
+concurrency: refresh-counts
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Read the counts
+        run: |
+          if [ "$GITHUB_REF" = "refs/heads/main" ]; then
+            python3 scripts/refresh_counts.py
+          else
+            python3 scripts/refresh_counts.py --dry-run
+          fi
+      - name: Save if anything changed (main only)
+        if: github.ref == 'refs/heads/main'
+        run: |
+          if git diff --quiet -- creators.json; then echo "No changes."; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add creators.json
+          git commit -m "Daily follower counts from the public roster page"
+          git push
