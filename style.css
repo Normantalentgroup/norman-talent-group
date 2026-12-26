@@ -171,6 +171,7 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
 /* Past work (For Brands): one card per live recap page */
 .work-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; margin-top: 48px; }
 .work-card { background: var(--s1); border: 1px solid var(--line); border-radius: var(--r); padding: 28px 28px 26px; display: flex; flex-direction: column; transition: border-color .15s; }
+.work-card[hidden] { display: none; }
 .work-card:hover { border-color: var(--hair); }
 .work-brand { font-size: 12px; letter-spacing: .1em; text-transform: uppercase; color: var(--clay); margin: 0 0 14px; }
 .work-card h3 { font-size: 26px; line-height: 1.15; margin-bottom: 10px; }
