@@ -20,7 +20,7 @@ Usage:
   python3 scripts/refresh_counts.py             # read, then write creators.json
   python3 scripts/refresh_counts.py --dry-run   # read and report, write nothing
 """
-import argparse, datetime, json, os, re, sys, urllib.request
+import argparse, datetime, json, os, re, sys, urllib.request, zoneinfo
 
 DECK = "https://www.creatorsjet.com/deck/norman-talent-group"
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -88,7 +88,7 @@ def main():
 
     raw = open(TARGET, encoding="utf-8").read()
     data = json.loads(raw)
-    today = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=-7))).date()  # Denver, winter
+    today = datetime.datetime.now(zoneinfo.ZoneInfo("America/New_York")).date()
     stamp = today.strftime("%b %-d %Y")
 
     deck = read_deck()

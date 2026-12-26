@@ -7,7 +7,7 @@
 name: Refresh follower counts
 on:
   schedule:
-    - cron: "15 13 * * *"   # about 6:15 AM Denver time, every day
+    - cron: "15 13 * * *"   # about 8:15 AM New York time, every day
   workflow_dispatch:
   push:
     branches-ignore: [main]
