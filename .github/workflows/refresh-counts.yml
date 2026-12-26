@@ -1,7 +1,7 @@
 # Refreshes follower counts in creators.json once a day from the public
 # CreatorsJet roster page. Free: no key and no secret.
 # Scheduled runs only happen from the default branch (main), where the new
-# numbers are saved and the site updates itself.
+# numbers are saved, the site is republished, and the job checks the page shows them.
 # On any other branch, a push that touches this job runs it as a dry run: it
 # reads the pages and reports, and writes nothing.
 name: Refresh follower counts
@@ -13,9 +13,11 @@ on:
     branches-ignore: [main]
     paths:
       - "scripts/refresh_counts.py"
+      - "scripts/publish_counts.sh"
       - ".github/workflows/refresh-counts.yml"
 permissions:
   contents: write
+  pages: write   # to ask for a republish after saving
 concurrency: refresh-counts
 jobs:
   refresh:
@@ -38,3 +40,8 @@ jobs:
           git add creators.json
           git commit -m "Daily follower counts from the public roster page"
           git push
+      - name: Republish and check the website shows them (main only)
+        if: github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash scripts/publish_counts.sh
