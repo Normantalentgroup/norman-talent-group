@@ -4,10 +4,11 @@
 Where the numbers come from:
   1. The public CreatorsJet roster page (DECK). It lists Instagram and TikTok
      counts for every creator who has a kit there.
-  2. A creator's public TikTok profile, only when the roster page has no usable
-     TikTok count for a creator who is on that page.
+  2. A creator's public TikTok profile, when the roster page has no usable
+     TikTok count for that creator.
 
-A creator who is not on the roster page is left exactly as typed. This script
+A creator who is not on the roster page keeps the typed Instagram count: Instagram
+shows no number to a visitor who is not signed in. This script
 never adds or removes a creator or a platform, and never touches names, photos
 or descriptions.
 
@@ -102,11 +103,11 @@ def main():
     rows, held, kept = [], [], []
     for c in data["creators"]:
         ig = c["platforms"].get("instagram")
-        if not ig or ("instagram", username(ig["url"])) not in deck:
-            kept.append(c["name"])
-            continue
+        on_page = bool(ig) and ("instagram", username(ig["url"])) in deck
+        if not on_page:
+            kept.append(c["name"] + " (Instagram)")
         for plat, p in c["platforms"].items():
-            if plat not in ("instagram", "tiktok"):
+            if plat not in ("instagram", "tiktok") or (plat == "instagram" and not on_page):
                 continue
             user, old = username(p["url"]), p.get("followers") or 0
             new, source = deck.get((plat, user)), "CreatorsJet public roster page"
